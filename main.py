@@ -6,6 +6,7 @@ ENTRY = "Sorry I'm late — the elevator stopped on every floor like it was coll
 
 
 def main() -> None:
+    assert 1 <= len(ENTRY) <= 140, "entry must fit the one-line cap"
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(ENTRY + "\n")
